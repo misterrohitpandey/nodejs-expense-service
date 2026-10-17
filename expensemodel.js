@@ -1,6 +1,8 @@
 import mongoose from "mongoose";
 
-mongoose.connect("mongodb://localhost:27017/expenseDB");
+mongoose.connect(
+  process.env.MONGODB_URI || "mongodb://localhost:27017/expenseDB",
+);
 
 const expenseSchema = mongoose.Schema({
   name: String,

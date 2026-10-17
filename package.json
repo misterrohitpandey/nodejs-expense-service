@@ -8,6 +8,7 @@
   "main": "nodeserver.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node nodeserver.js",
     "nodeserver": "node --watch nodeserver.js"
   },
   "dependencies": {
